@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Resume Screener</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1>🤖 AI Resume Screener</h1>
+
+    <form method="POST" enctype="multipart/form-data">
+
+        <h3>📄 Upload Job Description (PDF)</h3>
+        <input type="file" name="jd" accept=".pdf" required>
+
+        <h3>👤 Upload Resume (PDF)</h3>
+        <input type="file" name="resume" accept=".pdf" required>
+
+        <button type="submit">
+            🚀 Analyze Resume
+        </button>
+
+    </form>
+
+    {% if result %}
+    <div class="result">
+        <pre>{{ result }}</pre>
+    </div>
+    {% endif %}
+
+</div>
+
+</body>
+</html>

@@ -1,0 +1,144 @@
+/* Google Font */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background:linear-gradient(135deg,#667eea,#764ba2,#6dd5ed);
+    background-size:300% 300%;
+    animation:bgMove 12s infinite alternate;
+    padding:40px;
+}
+
+@keyframes bgMove{
+    0%{
+        background-position:left;
+    }
+    100%{
+        background-position:right;
+    }
+}
+
+.container{
+    width:900px;
+    max-width:95%;
+    background:rgba(255,255,255,0.12);
+    border:1px solid rgba(255,255,255,0.2);
+    backdrop-filter:blur(18px);
+    -webkit-backdrop-filter:blur(18px);
+    border-radius:25px;
+    padding:40px;
+    box-shadow:0 20px 45px rgba(0,0,0,.25);
+}
+
+h1{
+    text-align:center;
+    color:#fff;
+    margin-bottom:35px;
+    font-size:40px;
+    font-weight:700;
+}
+
+h3{
+    color:white;
+    margin-top:20px;
+    margin-bottom:10px;
+}
+
+input[type=file]{
+    width:100%;
+    background:rgba(255,255,255,.15);
+    color:white;
+    border:none;
+    border-radius:12px;
+    padding:14px;
+    cursor:pointer;
+    margin-bottom:20px;
+}
+
+input[type=file]::file-selector-button{
+    border:none;
+    background:#00c6ff;
+    color:white;
+    padding:10px 18px;
+    border-radius:8px;
+    cursor:pointer;
+    transition:.3s;
+}
+
+input[type=file]::file-selector-button:hover{
+    background:#0072ff;
+}
+
+button{
+    width:100%;
+    padding:16px;
+    margin-top:10px;
+    border:none;
+    border-radius:12px;
+    background:linear-gradient(45deg,#00c6ff,#0072ff);
+    color:white;
+    font-size:18px;
+    font-weight:600;
+    cursor:pointer;
+    transition:.3s;
+}
+
+button:hover{
+    transform:translateY(-3px);
+    box-shadow:0 10px 25px rgba(0,114,255,.5);
+}
+
+.result{
+    margin-top:35px;
+    background:rgba(255,255,255,.18);
+    border:1px solid rgba(255,255,255,.25);
+    backdrop-filter:blur(15px);
+    border-radius:18px;
+    padding:25px;
+    color:white;
+    font-size:16px;
+    line-height:1.7;
+    white-space:pre-wrap;
+    min-height:180px;
+    overflow:auto;
+}
+
+pre{
+    white-space:pre-wrap;
+    color:white;
+}
+
+::-webkit-scrollbar{
+    width:8px;
+}
+
+::-webkit-scrollbar-thumb{
+    background:white;
+    border-radius:10px;
+}
+
+@media(max-width:768px){
+
+.container{
+    padding:25px;
+}
+
+h1{
+    font-size:30px;
+}
+
+button{
+    font-size:16px;
+}
+
+}
